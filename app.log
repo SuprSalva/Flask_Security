@@ -1,0 +1,230 @@
+INFO:root:Usuario inició sesión
+WARNING:root:Intento fallido
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 552-369-045
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:48:56] "[32mGET /profile HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:48:57] "GET /login?next=/profile HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:48:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:49:00] "GET /security/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:49:05] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:49:05] "GET /profile HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:49:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:49:48] "GET /security/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:50:27] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:50:27] "GET /profile HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Mar/2026 16:50:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in 'C:\\idgs805_seg\\flask_auth\\project\\auth.py', reloading
+2026-03-21 17:13:18,533 - INFO - Inicio de la aplicación
+2026-03-21 17:13:18,836 - WARNING -  * Debugger is active!
+2026-03-21 17:13:18,854 - INFO -  * Debugger PIN: 552-369-045
+2026-03-21 17:13:50,811 - INFO - Inicio de la aplicación
+2026-03-21 17:13:51,118 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-21 17:13:51,118 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-21 17:13:51,123 - INFO -  * Restarting with stat
+2026-03-21 17:13:53,584 - INFO - Inicio de la aplicación
+2026-03-21 17:13:53,873 - WARNING -  * Debugger is active!
+2026-03-21 17:13:53,890 - INFO -  * Debugger PIN: 552-369-045
+2026-03-21 17:16:49,175 - INFO - Inicio de la aplicación
+2026-03-21 17:16:49,429 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-21 17:16:49,429 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-21 17:17:24,656 - INFO - 127.0.0.1 - - [21/Mar/2026 17:17:24] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:17:29,370 - INFO - Login exitoso: aracegonza11@gmail.com
+2026-03-21 17:17:29,374 - INFO - 127.0.0.1 - - [21/Mar/2026 17:17:29] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:17:29,413 - INFO - 127.0.0.1 - - [21/Mar/2026 17:17:29] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:17:29,521 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:17:29,526 - INFO - 127.0.0.1 - - [21/Mar/2026 17:17:29] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:19:24,140 - INFO - Usuario cerró sesión
+2026-03-21 17:19:24,144 - INFO - 127.0.0.1 - - [21/Mar/2026 17:19:24] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-21 17:19:24,181 - INFO - 127.0.0.1 - - [21/Mar/2026 17:19:24] "GET / HTTP/1.1" 200 -
+2026-03-21 17:19:24,305 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:19:24,306 - INFO - 127.0.0.1 - - [21/Mar/2026 17:19:24] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:24:50,458 - INFO - 127.0.0.1 - - [21/Mar/2026 17:24:50] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:25:09,623 - INFO - 127.0.0.1 - - [21/Mar/2026 17:25:09] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:27:58,636 - INFO - 127.0.0.1 - - [21/Mar/2026 17:27:58] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:28:34,428 - INFO - Nuevo usuario registrado: paola@ejemplo.com
+2026-03-21 17:28:34,430 - INFO - 127.0.0.1 - - [21/Mar/2026 17:28:34] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-21 17:28:34,450 - INFO - 127.0.0.1 - - [21/Mar/2026 17:28:34] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:28:45,748 - INFO - Login exitoso: paola@ejemplo.com
+2026-03-21 17:28:45,751 - INFO - 127.0.0.1 - - [21/Mar/2026 17:28:45] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:28:45,780 - INFO - 127.0.0.1 - - [21/Mar/2026 17:28:45] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:28:45,925 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:28:45,929 - INFO - 127.0.0.1 - - [21/Mar/2026 17:28:45] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:29:09,843 - INFO - 127.0.0.1 - - [21/Mar/2026 17:29:09] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:29:12,482 - INFO - Usuario cerró sesión
+2026-03-21 17:29:12,491 - INFO - 127.0.0.1 - - [21/Mar/2026 17:29:12] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-21 17:29:12,523 - INFO - 127.0.0.1 - - [21/Mar/2026 17:29:12] "GET / HTTP/1.1" 200 -
+2026-03-21 17:29:12,688 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:29:12,690 - INFO - 127.0.0.1 - - [21/Mar/2026 17:29:12] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:30:40,496 - INFO - 127.0.0.1 - - [21/Mar/2026 17:30:40] "GET / HTTP/1.1" 200 -
+2026-03-21 17:31:43,898 - INFO - 127.0.0.1 - - [21/Mar/2026 17:31:43] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:32:10,171 - INFO - Nuevo usuario registrado: araceli@ejemplo.com
+2026-03-21 17:32:10,173 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:10] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-21 17:32:10,192 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:10] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:32:24,071 - WARNING - Intento fallido de login con email: araceli@ejemplo.com
+2026-03-21 17:32:24,075 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:24] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:32:24,095 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:24] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:32:24,203 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:32:24,204 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:24] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:32:35,443 - INFO - Login exitoso: araceli@ejemplo.com
+2026-03-21 17:32:35,448 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:35] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:32:35,484 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:35] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:32:35,831 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:32:35,833 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:35] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:32:38,895 - INFO - Usuario cerró sesión
+2026-03-21 17:32:38,900 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:38] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-21 17:32:38,919 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:38] "GET / HTTP/1.1" 200 -
+2026-03-21 17:32:39,071 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:32:39,073 - INFO - 127.0.0.1 - - [21/Mar/2026 17:32:39] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:35:45,539 - INFO - 127.0.0.1 - - [21/Mar/2026 17:35:45] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:36:15,480 - INFO - Nuevo usuario registrado: pao@ejemplo.com
+2026-03-21 17:36:15,482 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:15] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-21 17:36:15,500 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:15] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:36:29,950 - WARNING - Intento fallido de login con email: paola@ejemplo.com
+2026-03-21 17:36:29,954 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:29] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:36:29,974 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:29] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:36:30,087 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:36:30,088 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:30] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:36:42,096 - INFO - Login exitoso: paola@ejemplo.com
+2026-03-21 17:36:42,099 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:42] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:36:42,128 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:42] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:36:42,278 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:36:42,282 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:42] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:36:46,650 - INFO - Usuario cerró sesión
+2026-03-21 17:36:46,656 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:46] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-21 17:36:46,686 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:46] "GET / HTTP/1.1" 200 -
+2026-03-21 17:36:46,823 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:36:46,824 - INFO - 127.0.0.1 - - [21/Mar/2026 17:36:46] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:38:24,870 - INFO - 127.0.0.1 - - [21/Mar/2026 17:38:24] "GET /security/register HTTP/1.1" 200 -
+2026-03-21 17:38:53,393 - INFO - Nuevo usuario registrado: paola@ejemplo3.com
+2026-03-21 17:38:53,395 - INFO - 127.0.0.1 - - [21/Mar/2026 17:38:53] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-21 17:38:54,761 - INFO - 127.0.0.1 - - [21/Mar/2026 17:38:54] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:39:09,127 - WARNING - Intento fallido de login con email: paola@ejemplo3.com
+2026-03-21 17:39:09,131 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:09] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:39:09,151 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:09] "GET /security/login HTTP/1.1" 200 -
+2026-03-21 17:39:09,250 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:39:09,258 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:09] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:39:17,751 - INFO - Login exitoso: paola@ejemplo3.com
+2026-03-21 17:39:17,756 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:17] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-21 17:39:17,784 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:17] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:39:17,923 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:39:17,927 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:17] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-21 17:39:21,201 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:21] "GET /profile HTTP/1.1" 200 -
+2026-03-21 17:39:24,626 - INFO - Usuario cerró sesión
+2026-03-21 17:39:24,631 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:24] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-21 17:39:24,651 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:24] "GET / HTTP/1.1" 200 -
+2026-03-21 17:39:24,807 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-21 17:39:24,809 - INFO - 127.0.0.1 - - [21/Mar/2026 17:39:24] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:46:55,193 - INFO - Inicio de la aplicación
+2026-03-26 16:48:02,452 - INFO - Inicio de la aplicación
+2026-03-26 16:48:27,168 - INFO - Inicio de la aplicación
+2026-03-26 16:48:27,349 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:48:27,349 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:50:00,222 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:00] "GET / HTTP/1.1" 200 -
+2026-03-26 16:50:01,004 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:01,005 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:01] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:10,525 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:10] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 16:50:10,626 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:10,642 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:10] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:17,138 - INFO - Login exitoso: salva@gmail.com
+2026-03-26 16:50:17,141 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:17] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 16:50:17,157 - ERROR - Error: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 16:50:17,158 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:17] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 16:50:17,227 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:17,228 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:17] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:20,887 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:20,888 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:20] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:22,963 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:22] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 16:50:23,051 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:23,053 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:23] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:34,586 - INFO - Nuevo usuario registrado: s@gmail.com
+2026-03-26 16:50:34,586 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:34] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 16:50:34,594 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:34] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 16:50:34,653 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:34,654 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:34] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:50:39,624 - INFO - Login exitoso: s@gmail.com
+2026-03-26 16:50:39,625 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:39] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 16:50:39,634 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:39] "GET /profile HTTP/1.1" 200 -
+2026-03-26 16:50:39,692 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:50:39,693 - INFO - 127.0.0.1 - - [26/Mar/2026 16:50:39] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:51:42,261 - INFO - 127.0.0.1 - - [26/Mar/2026 16:51:42] "GET /profile HTTP/1.1" 200 -
+2026-03-26 16:51:42,303 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:51:42,304 - INFO - 127.0.0.1 - - [26/Mar/2026 16:51:42] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:51:43,184 - INFO - 127.0.0.1 - - [26/Mar/2026 16:51:43] "GET /profile HTTP/1.1" 200 -
+2026-03-26 16:51:43,223 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:51:43,227 - INFO - 127.0.0.1 - - [26/Mar/2026 16:51:43] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:07,529 - INFO - Inicio de la aplicación
+2026-03-26 16:52:07,607 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:52:07,607 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:52:11,820 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:11] "[32mGET /profile HTTP/1.1[0m" 302 -
+2026-03-26 16:52:11,890 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:11] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:11,939 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:11,940 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:11] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:14,021 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:14] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:14,059 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:14,060 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:14] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:14,784 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:14] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:14,831 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:14,831 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:14] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:15,315 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:15] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:15,348 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:15,349 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:15] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:15,717 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:15] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:15,752 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:15,753 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:15] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:16,175 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:16] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:16,212 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:16,212 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:16] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:22,682 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:22] "POST /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:22,719 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:22,721 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:22] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:27,248 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:27] "POST /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:27,286 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:27,287 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:27] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:44,078 - INFO - Inicio de la aplicación
+2026-03-26 16:52:44,159 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:52:44,160 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:52:48,061 - INFO - The CSRF token is invalid.
+2026-03-26 16:52:48,109 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:48] "POST /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:48,141 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:48,142 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:52:50,955 - INFO - The CSRF token is invalid.
+2026-03-26 16:52:50,957 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:50] "POST /login?next=/profile HTTP/1.1" 200 -
+2026-03-26 16:52:50,993 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:52:50,994 - INFO - 127.0.0.1 - - [26/Mar/2026 16:52:50] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:53:11,665 - INFO - Inicio de la aplicación
+2026-03-26 16:53:11,739 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:53:11,739 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:53:18,753 - INFO - 127.0.0.1 - - [26/Mar/2026 16:53:18] "GET / HTTP/1.1" 200 -
+2026-03-26 16:53:18,913 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:53:18,913 - INFO - 127.0.0.1 - - [26/Mar/2026 16:53:18] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:53:55,437 - INFO - 127.0.0.1 - - [26/Mar/2026 16:53:55] "GET / HTTP/1.1" 200 -
+2026-03-26 16:53:55,539 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:53:55,539 - INFO - 127.0.0.1 - - [26/Mar/2026 16:53:55] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:54:02,382 - INFO - Inicio de la aplicación
+2026-03-26 16:54:02,448 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:54:02,448 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:54:05,628 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:05] "GET / HTTP/1.1" 200 -
+2026-03-26 16:54:05,657 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:54:05,658 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:05] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:54:26,521 - INFO - Inicio de la aplicación
+2026-03-26 16:54:26,593 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 16:54:26,593 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 16:54:28,976 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:28] "GET / HTTP/1.1" 200 -
+2026-03-26 16:54:29,010 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:54:29,010 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:29] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:54:37,830 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:37] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 16:54:37,886 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:54:37,886 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:37] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-03-26 16:54:43,489 - INFO - Login exitoso: s@gmail.com
+2026-03-26 16:54:43,492 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:43] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 16:54:43,507 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:43] "GET /profile HTTP/1.1" 200 -
+2026-03-26 16:54:43,559 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 16:54:43,561 - INFO - 127.0.0.1 - - [26/Mar/2026 16:54:43] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
